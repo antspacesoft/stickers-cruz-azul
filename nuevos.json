@@ -3,20 +3,26 @@
    "ios_app_store_link":"",
    "sticker_packs":[
       {
+         "identifier":"apertura2026c2",
+         "name":"vs León (2)",
+         "animated_sticker_pack":false,
+         "stickers":"22"
+      },      
+      {
          "identifier":"apertura2026c1",
-         "name":"vs León",
+         "name":"vs León (1)",
          "animated_sticker_pack":false,
          "stickers":"17"
       },      
       {
          "identifier":"diadelarevolucion2",
-         "name":"Dia de la Revolucion (2)",
+         "name":"Día de la Revolucion (2)",
          "animated_sticker_pack":false,
          "stickers":"15"
       },
       {
          "identifier":"diadelarevolucion",
-         "name":"Dia de la Revolucion",
+         "name":"Día de la Revolucion",
          "animated_sticker_pack":false,
          "stickers":"10"
       },
