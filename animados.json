@@ -3,6 +3,13 @@
    "ios_app_store_link":"",
    "sticker_packs":[
       {
+         "identifier":"golas2",
+         "name":"¨Vamos Cruz Azul",
+         "animated_sticker_pack":true,
+         "sound_sticker_pack":true,         
+         "stickers":"6"
+      },
+      {
          "identifier":"golas1",
          "name":"¨Pack Gol(2)",
          "animated_sticker_pack":true,
